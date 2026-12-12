@@ -16,20 +16,21 @@
 
 ---
 
-## 01 — ABOUT ME
+## 👨‍💻 About Me
 
-```js
-const selva = {
-  role: "MERN Stack Developer",
-  education: "MCA — 2025 to Present",
-  college: "Bharath Institute of Higher Education and Research",
-  location: "Chennai, Tamil Nadu, India",
-  skills: ["React.js", "Node.js", "Express.js", "MongoDB"],
-  goal: "Build useful, responsive and reliable web applications"
-};
-```
+🎓 MCA Student at Bharath Institute of Higher Education and Research.
 
-I'm an MCA student and aspiring Full-Stack Developer with hands-on project experience building responsive web applications, integrating REST APIs, and developing role-based workflows with the MERN stack.
+💻 Aspiring MERN Stack Developer passionate about building responsive and user-friendly web applications.
+
+🚀 Currently working with React.js, Node.js, Express.js, and MongoDB.
+
+🌱 Improving my full-stack development skills through real-world projects.
+
+🎯 Goal: To become a professional Full-Stack Developer and contribute to impactful software projects.
+
+📍 Chennai, Tamil Nadu, India
+
+🌐 **[Portfolio](https://my-portfolio-xi-eight-30.vercel.app/)** | **[LinkedIn](https://www.linkedin.com/in/selva-vinayagam-59828a297)** | **[GitHub](https://github.com/SelvaSardar)**
 
 ## 02 — TECH STACK
 
